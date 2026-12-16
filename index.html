@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08070d" />
+    <meta name="description" content="A new chapter in AI is taking shape. Meet AIShelfX and be ready when the doors open." />
+    <meta property="og:title" content="AIShelfX — Your AI world, within reach" />
+    <meta property="og:description" content="A new chapter in AI is taking shape. Get ready for the AIShelfX launch." />
+    <meta property="og:type" content="website" />
+    <title>AIShelfX — Your AI world, within reach</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div class="site-noise" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow--bottom" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="AIShelfX home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 2.5 33.5 18 18 33.5 2.5 18 18 2.5Z" stroke="currentColor" stroke-width="1.35" />
+            <path d="m18 9 9 9-9 9-9-9 9-9Z" stroke="currentColor" stroke-width="1.5" />
+            <path d="M18 9v18M9 18h18" stroke="currentColor" stroke-width=".8" opacity=".55" />
+            <circle cx="18" cy="18" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-word">AISHELF<span class="brand-x">X</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#vision">The vision</a>
+        <a href="#countdown">Launch countdown</a>
+        <a class="nav-cta" href="#access">Early access <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> SOMETHING NEW IS TAKING SHAPE</p>
+          <h1 id="hero-title">Your AI world.<br /><span class="headline-glow">Within reach.</span></h1>
+          <p class="hero-description">A more considered space for the tools shaping what comes next. AIShelfX is almost ready to open its doors.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#access">Be first in <span class="button-arrow" aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#vision">Discover the vision <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="note-rule"></span><span>THE NEXT CHAPTER STARTS HERE</span></div>
+        </div>
+
+        <div class="hero-art" aria-label="Abstract orbital illustration of the AIShelfX launch" role="img">
+          <div class="art-halo art-halo--outer"></div>
+          <div class="art-halo art-halo--inner"></div>
+          <div class="orbit orbit--one"><span></span></div>
+          <div class="orbit orbit--two"><span></span></div>
+          <div class="orbit orbit--three"></div>
+          <div class="orbit-center">
+            <img src="/manus-storage/public/async-images/ctg8kWrPJdUuXwGfzHW2OR/image-1.webp" alt="" />
+          </div>
+          <div class="art-card art-card--top"><span class="card-orbit-icon">✳</span><span><strong>THE AI ERA</strong><small>Curated for your next idea</small></span></div>
+          <div class="art-card art-card--bottom"><span class="card-pulse"></span><span><strong>OPENING SOON</strong><small>AIShelfX · 01 / 01</small></span></div>
+          <span class="art-coordinate art-coordinate--one">40° 43′ 55″ N</span>
+          <span class="art-coordinate art-coordinate--two">NEW SIGNAL · 001</span>
+          <span class="art-star art-star--one">✳</span><span class="art-star art-star--two">✧</span><span class="art-star art-star--three">·</span>
+        </div>
+        <a class="scroll-cue" href="#countdown" aria-label="Scroll to the launch countdown"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="countdown-section section-shell" id="countdown" aria-labelledby="countdown-heading">
+        <div class="countdown-topline">
+          <div><p class="eyebrow eyebrow--muted">THE OPENING MOMENT</p><h2 id="countdown-heading">A new chapter is <span>on the horizon.</span></h2></div>
+          <div class="launch-status"><span class="status-dot"></span><span>LAUNCH SEQUENCE <b>ACTIVE</b></span></div>
+        </div>
+        <div class="countdown-panel glass-panel">
+          <div class="countdown-date"><span class="date-icon" aria-hidden="true">◈</span><span>THE AISHELFX LAUNCH</span><span class="date-divider"></span><time id="launch-date" datetime="2027-01-13T10:51:29+05:30">JANUARY 13, 2027</time></div>
+          <div class="countdown-clock" id="countdown-clock" role="timer" aria-label="Time remaining until the AIShelfX launch">
+            <div class="time-unit"><span class="time-value" id="days">30</span><span class="time-label">DAYS</span></div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span class="time-value" id="hours">00</span><span class="time-label">HOURS</span></div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span class="time-value" id="minutes">00</span><span class="time-label">MINUTES</span></div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span class="time-value" id="seconds">00</span><span class="time-label">SECONDS</span></div>
+          </div>
+          <div class="countdown-bottom"><span>THE MOMENT IS GETTING CLOSER</span><span class="countdown-line"></span><span class="countdown-mark" aria-hidden="true">✳</span></div>
+          <p class="launch-passed" id="launch-passed" hidden>The launch moment has arrived.</p>
+        </div>
+      </section>
+
+      <section class="vision-section section-shell" id="vision" aria-labelledby="vision-heading">
+        <div class="vision-index"><span>01</span><span class="index-line"></span><span>THE VISION</span></div>
+        <div class="vision-content">
+          <p class="eyebrow eyebrow--muted">A SPACE FOR WHAT’S NEXT</p>
+          <h2 id="vision-heading">Less searching.<br /><span class="headline-glow">More possibility.</span></h2>
+          <p class="vision-description">AI is moving fast. AIShelfX is being built to make that world feel a little closer, clearer, and more yours. A new space is on its way—and this is your first look at what’s to come.</p>
+          <a class="text-link text-link--violet" href="#access">Be part of the beginning <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="vision-seal" aria-hidden="true"><span class="seal-ring seal-ring--one"></span><span class="seal-ring seal-ring--two"></span><span class="seal-diamond">✳</span><span class="seal-caption">MADE FOR<br />WHAT’S NEXT</span></div>
+      </section>
+
+      <section class="access-section section-shell" id="access" aria-labelledby="access-heading">
+        <div class="access-orb access-orb--one" aria-hidden="true"></div><div class="access-orb access-orb--two" aria-hidden="true"></div>
+        <div class="access-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> FIRST TO KNOW. FIRST THROUGH THE DOOR.</p>
+          <h2 id="access-heading">Be there<br />from the <span class="headline-glow">beginning.</span></h2>
+          <p>Early access is coming. Join the list to be among the first to hear when AIShelfX opens.</p>
+          <div class="access-footnote"><span class="tiny-shield" aria-hidden="true">◇</span> LAUNCH NEWS ONLY. NO NOISE.</div>
+        </div>
+
+        <div class="registration-card glass-panel" id="registration-card">
+          <div class="registration-head"><span class="card-kicker">EARLY ACCESS</span><span class="coming-badge"><span></span> OPENING SOON</span></div>
+          <!-- SENDER EMBED SLOT: Replace the inactive preview panel below with the official website-form embed code copied from your Sender account. See SENDER_SETUP.md. No registration is active before that connection. -->
+          <div class="sender-placeholder" id="sender-placeholder">
+            <div class="sender-placeholder__intro"><span class="placeholder-icon" aria-hidden="true">✳</span><div><h3>Your invitation awaits.</h3><p>Be first in line when the doors open.</p></div></div>
+            <div class="placeholder-field"><span>FULL NAME</span><div class="mock-input" aria-hidden="true">Your name</div></div>
+            <div class="placeholder-field"><span>EMAIL ADDRESS</span><div class="mock-input" aria-hidden="true">you@example.com</div></div>
+            <button class="button button-disabled" type="button" disabled aria-describedby="sender-status">Registration opens when Sender is connected <span aria-hidden="true">↗</span></button>
+            <p class="sender-status" id="sender-status"><span class="status-info" aria-hidden="true">i</span> Signups are not active yet. Add your Sender form embed here to collect registrations.</p>
+          </div>
+          <div class="success-preview" id="success-preview" hidden>
+            <div class="preview-label"><span class="preview-badge">DESIGN PREVIEW</span><span>No registration was submitted</span></div>
+            <div class="success-art" aria-hidden="true"><span class="success-ring success-ring--outer"></span><span class="success-ring success-ring--inner"></span><span class="success-check">✓</span><span class="success-spark success-spark--one">✧</span><span class="success-spark success-spark--two">·</span></div>
+            <p class="success-eyebrow">YOU’RE ON THE LIST</p>
+            <h3>It starts<br />with a <span>first look.</span></h3>
+            <p class="success-copy">Thanks for being here at the beginning. The AIShelfX launch announcement is on its way.</p>
+            <div class="success-confirmation"><span class="confirmation-dot"></span> YOUR PLACE IN THE FUTURE, RESERVED <span aria-hidden="true">✳</span></div>
+          </div>
+          <div class="registration-footer"><span id="preview-helper">See how the confirmation screen will look</span><button class="preview-toggle" id="preview-toggle" type="button" aria-pressed="false">Preview success screen <span aria-hidden="true">↗</span></button></div>
+        </div>
+      </section>
+
+      <section class="closing-note section-shell" aria-label="Launch note"><span class="closing-star" aria-hidden="true">✳</span><p>THE FUTURE IS A LITTLE CLOSER.</p><span class="closing-star" aria-hidden="true">✳</span></section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand brand--footer" href="#top" aria-label="AIShelfX home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M18 2.5 33.5 18 18 33.5 2.5 18 18 2.5Z" stroke="currentColor" stroke-width="1.35" /><path d="m18 9 9 9-9 9-9-9 9-9Z" stroke="currentColor" stroke-width="1.5" /><circle cx="18" cy="18" r="2.2" fill="currentColor" /></svg></span><span class="brand-word">AISHELF<span class="brand-x">X</span></span></a>
+      <span class="footer-note">A NEW CHAPTER IS TAKING SHAPE.</span>
+      <a class="back-top" href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+      <span class="copyright">© <span id="year">2026</span> AISHELFX</span>
+    </footer>
+  </body>
+</html>
